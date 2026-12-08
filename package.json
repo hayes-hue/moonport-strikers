@@ -1,0 +1,1 @@
+{"description":"Moonport Strikers — a five-a-side soccer game for the make.fun soccer bounty","devDependencies":{"playwright":"^1.49.1"},"license":"MIT","name":"moonport-strikers","private":true,"scripts":{"build":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
